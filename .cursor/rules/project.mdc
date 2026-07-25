@@ -1,0 +1,13 @@
+---
+description: Project conventions for liborcupal.cz
+alwaysApply: true
+---
+
+# liborcupal.cz
+
+- Personal site for Libor Cupal on Cloudflare Workers (TanStack Start).
+- Prefer PowerShell-friendly commands on Windows.
+- Edit copy in `src/data/profile.ts` before changing layout.
+- No separate Node backend — use Workers / Start server functions if needed.
+- Do not commit secrets; use Wrangler secrets.
+- Keep the homepage composition simple: brand-first hero, light sections below.
